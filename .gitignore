@@ -1,0 +1,15 @@
+node_modules
+.DS_Store
+dist
+.env
+test-results/
+playwright-report/
+docs/evidence/*
+!docs/evidence/r2-iteration/
+docs/evidence/r2-iteration/*
+!docs/evidence/r2-iteration/balance-grid.json
+!docs/evidence/showcase/
+docs/evidence/showcase/*
+!docs/evidence/showcase/strategy-probe.json
+.agent-review/
+docs/*-local-build.zip

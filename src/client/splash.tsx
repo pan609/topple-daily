@@ -1,0 +1,10 @@
+import './style.css';
+import { createRoot } from 'react-dom/client';
+import { context, requestExpandedMode } from '@devvit/web/client';
+import { dailyCastle, dayKey, dayNumber, allowedDay } from '../shared/levels.ts';
+import { isRecord } from '../shared/types.ts';
+import { FeedCard } from './FeedCard.tsx';
+const data: unknown = context.postData;
+const day = isRecord(data) && allowedDay(data.dayKey) ? data.dayKey : dayKey();
+const root = document.getElementById('root');
+if (root) createRoot(root).render(<FeedCard castle={dailyCastle(day)} number={dayNumber(day)} onPlay={event => requestExpandedMode(event.nativeEvent, 'game')}/>);

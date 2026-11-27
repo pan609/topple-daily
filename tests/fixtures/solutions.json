@@ -1,0 +1,452 @@
+[
+  {
+    "day": "2026-11-26",
+    "run": {
+      "version": "topple-4",
+      "shots": [
+        {
+          "ammo": "iron",
+          "angle": -12,
+          "power": 0.7,
+          "triggerFrame": null
+        },
+        {
+          "ammo": "iron",
+          "angle": -12,
+          "power": 0.85,
+          "triggerFrame": null
+        }
+      ]
+    },
+    "result": {
+      "cleared": true,
+      "stars": 3,
+      "score": 4130,
+      "spent": 40,
+      "shots": 2,
+      "guards": 6,
+      "totalGuards": 6,
+      "destruction": 93,
+      "combos": []
+    }
+  },
+  {
+    "day": "2026-11-27",
+    "run": {
+      "version": "topple-4",
+      "shots": [
+        {
+          "ammo": "iron",
+          "angle": -20,
+          "power": 1,
+          "triggerFrame": null
+        }
+      ]
+    },
+    "result": {
+      "cleared": true,
+      "stars": 3,
+      "score": 4180,
+      "spent": 20,
+      "shots": 1,
+      "guards": 7,
+      "totalGuards": 7,
+      "destruction": 78,
+      "combos": []
+    }
+  },
+  {
+    "day": "2026-11-28",
+    "run": {
+      "version": "topple-4",
+      "shots": [
+        {
+          "ammo": "iron",
+          "angle": -16,
+          "power": 0.35,
+          "triggerFrame": null
+        },
+        {
+          "ammo": "iron",
+          "angle": -8,
+          "power": 1,
+          "triggerFrame": null
+        }
+      ]
+    },
+    "result": {
+      "cleared": true,
+      "stars": 3,
+      "score": 3520,
+      "spent": 40,
+      "shots": 2,
+      "guards": 6,
+      "totalGuards": 6,
+      "destruction": 72,
+      "combos": []
+    }
+  },
+  {
+    "day": "2026-11-29",
+    "run": {
+      "version": "topple-4",
+      "shots": [
+        {
+          "ammo": "iron",
+          "angle": -8,
+          "power": 1,
+          "triggerFrame": null
+        }
+      ]
+    },
+    "result": {
+      "cleared": true,
+      "stars": 3,
+      "score": 4190,
+      "spent": 20,
+      "shots": 1,
+      "guards": 6,
+      "totalGuards": 6,
+      "destruction": 79,
+      "combos": []
+    }
+  },
+  {
+    "day": "2026-11-30",
+    "run": {
+      "version": "topple-4",
+      "shots": [
+        {
+          "ammo": "iron",
+          "angle": -8,
+          "power": 0.85,
+          "triggerFrame": null
+        },
+        {
+          "ammo": "iron",
+          "angle": -24,
+          "power": 0.55,
+          "triggerFrame": null
+        },
+        {
+          "ammo": "iron",
+          "angle": -8,
+          "power": 0.85,
+          "triggerFrame": null
+        }
+      ]
+    },
+    "result": {
+      "cleared": true,
+      "stars": 2,
+      "score": 3780,
+      "spent": 60,
+      "shots": 3,
+      "guards": 6,
+      "totalGuards": 6,
+      "destruction": 93,
+      "combos": [
+        "SHATTER"
+      ]
+    }
+  },
+  {
+    "day": "2026-12-01",
+    "run": {
+      "version": "topple-4",
+      "shots": [
+        {
+          "ammo": "iron",
+          "angle": -32,
+          "power": 0.7,
+          "triggerFrame": null
+        },
+        {
+          "ammo": "iron",
+          "angle": -20,
+          "power": 0.55,
+          "triggerFrame": null
+        }
+      ]
+    },
+    "result": {
+      "cleared": true,
+      "stars": 3,
+      "score": 3510,
+      "spent": 40,
+      "shots": 2,
+      "guards": 6,
+      "totalGuards": 6,
+      "destruction": 71,
+      "combos": []
+    }
+  },
+  {
+    "day": "2026-12-02",
+    "run": {
+      "version": "topple-4",
+      "shots": [
+        {
+          "ammo": "iron",
+          "angle": -28,
+          "power": 0.85,
+          "triggerFrame": null
+        },
+        {
+          "ammo": "iron",
+          "angle": -68,
+          "power": 0.7,
+          "triggerFrame": null
+        },
+        {
+          "ammo": "iron",
+          "angle": -12,
+          "power": 0.7,
+          "triggerFrame": null
+        }
+      ]
+    },
+    "result": {
+      "cleared": true,
+      "stars": 2,
+      "score": 2840,
+      "spent": 60,
+      "shots": 3,
+      "guards": 6,
+      "totalGuards": 6,
+      "destruction": 64,
+      "combos": []
+    }
+  },
+  {
+    "day": "2026-12-03",
+    "run": {
+      "version": "topple-4",
+      "shots": [
+        {
+          "ammo": "iron",
+          "angle": -12,
+          "power": 0.7,
+          "triggerFrame": null
+        },
+        {
+          "ammo": "iron",
+          "angle": -48,
+          "power": 0.55,
+          "triggerFrame": null
+        }
+      ]
+    },
+    "result": {
+      "cleared": true,
+      "stars": 3,
+      "score": 4130,
+      "spent": 40,
+      "shots": 2,
+      "guards": 6,
+      "totalGuards": 6,
+      "destruction": 93,
+      "combos": []
+    }
+  },
+  {
+    "day": "2026-12-04",
+    "run": {
+      "version": "topple-4",
+      "shots": [
+        {
+          "ammo": "iron",
+          "angle": -32,
+          "power": 0.55,
+          "triggerFrame": null
+        }
+      ]
+    },
+    "result": {
+      "cleared": true,
+      "stars": 3,
+      "score": 4540,
+      "spent": 20,
+      "shots": 1,
+      "guards": 7,
+      "totalGuards": 7,
+      "destruction": 89,
+      "combos": [
+        "SHATTER"
+      ]
+    }
+  },
+  {
+    "day": "2026-12-05",
+    "run": {
+      "version": "topple-4",
+      "shots": [
+        {
+          "ammo": "iron",
+          "angle": -28,
+          "power": 0.7,
+          "triggerFrame": null
+        },
+        {
+          "ammo": "iron",
+          "angle": -8,
+          "power": 1,
+          "triggerFrame": null
+        }
+      ]
+    },
+    "result": {
+      "cleared": true,
+      "stars": 3,
+      "score": 3880,
+      "spent": 40,
+      "shots": 2,
+      "guards": 6,
+      "totalGuards": 6,
+      "destruction": 83,
+      "combos": [
+        "INFERNO"
+      ]
+    }
+  },
+  {
+    "day": "2026-12-06",
+    "run": {
+      "version": "topple-4",
+      "shots": [
+        {
+          "ammo": "iron",
+          "angle": -24,
+          "power": 1,
+          "triggerFrame": null
+        },
+        {
+          "ammo": "iron",
+          "angle": -8,
+          "power": 0.85,
+          "triggerFrame": null
+        }
+      ]
+    },
+    "result": {
+      "cleared": true,
+      "stars": 3,
+      "score": 3880,
+      "spent": 40,
+      "shots": 2,
+      "guards": 6,
+      "totalGuards": 6,
+      "destruction": 83,
+      "combos": [
+        "SHATTER"
+      ]
+    }
+  },
+  {
+    "day": "2026-12-07",
+    "run": {
+      "version": "topple-4",
+      "shots": [
+        {
+          "ammo": "fire",
+          "angle": -8,
+          "power": 0.35,
+          "triggerFrame": null
+        },
+        {
+          "ammo": "fire",
+          "angle": -8,
+          "power": 0.55,
+          "triggerFrame": null
+        },
+        {
+          "ammo": "fire",
+          "angle": -8,
+          "power": 0.7,
+          "triggerFrame": null
+        }
+      ]
+    },
+    "result": {
+      "cleared": true,
+      "stars": 2,
+      "score": 3350,
+      "spent": 75,
+      "shots": 3,
+      "guards": 6,
+      "totalGuards": 6,
+      "destruction": 85,
+      "combos": [
+        "INFERNO",
+        "CHAIN BLAST",
+        "SHATTER"
+      ]
+    }
+  },
+  {
+    "day": "2026-12-08",
+    "run": {
+      "version": "topple-4",
+      "shots": [
+        {
+          "ammo": "iron",
+          "angle": -72,
+          "power": 0.7,
+          "triggerFrame": null
+        }
+      ]
+    },
+    "result": {
+      "cleared": true,
+      "stars": 3,
+      "score": 4420,
+      "spent": 20,
+      "shots": 1,
+      "guards": 6,
+      "totalGuards": 6,
+      "destruction": 77,
+      "combos": [
+        "SHATTER"
+      ]
+    }
+  },
+  {
+    "day": "2026-12-09",
+    "run": {
+      "version": "topple-4",
+      "shots": [
+        {
+          "ammo": "iron",
+          "angle": -16,
+          "power": 0.55,
+          "triggerFrame": null
+        },
+        {
+          "ammo": "iron",
+          "angle": -16,
+          "power": 1,
+          "triggerFrame": null
+        },
+        {
+          "ammo": "iron",
+          "angle": -12,
+          "power": 1,
+          "triggerFrame": null
+        }
+      ]
+    },
+    "result": {
+      "cleared": true,
+      "stars": 2,
+      "score": 3310,
+      "spent": 60,
+      "shots": 3,
+      "guards": 6,
+      "totalGuards": 6,
+      "destruction": 86,
+      "combos": [
+        "SHATTER"
+      ]
+    }
+  }
+]

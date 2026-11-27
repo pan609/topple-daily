@@ -1,0 +1,223 @@
+{
+  "note": "Bounded heuristic search, not an optimality proof or player leaderboard.",
+  "castle": "powderworks-v2",
+  "report": [
+    {
+      "name": "Light the fuse",
+      "run": {
+        "version": "topple-4",
+        "shots": [
+          {
+            "ammo": "fire",
+            "angle": -64,
+            "power": 0.55,
+            "triggerFrame": null
+          },
+          {
+            "ammo": "splitter",
+            "angle": -72,
+            "power": 0.7,
+            "triggerFrame": 150
+          },
+          {
+            "ammo": "iron",
+            "angle": -16,
+            "power": 0.7,
+            "triggerFrame": null
+          }
+        ]
+      },
+      "result": {
+        "cleared": true,
+        "stars": 2,
+        "score": 2690,
+        "spent": 70,
+        "shots": 3,
+        "guards": 6,
+        "totalGuards": 6,
+        "destruction": 79,
+        "combos": []
+      },
+      "progress": 602969.6334677319,
+      "remaining": [],
+      "effects": {
+        "fire": 30,
+        "frost": 0,
+        "vortex": 0,
+        "blast": 0
+      }
+    },
+    {
+      "name": "Crack the crown",
+      "run": {
+        "version": "topple-4",
+        "shots": [
+          {
+            "ammo": "frost",
+            "angle": -8,
+            "power": 1,
+            "triggerFrame": null
+          },
+          {
+            "ammo": "iron",
+            "angle": -36,
+            "power": 0.55,
+            "triggerFrame": null
+          }
+        ]
+      },
+      "result": {
+        "cleared": true,
+        "stars": 3,
+        "score": 4200,
+        "spent": 45,
+        "shots": 2,
+        "guards": 6,
+        "totalGuards": 6,
+        "destruction": 90,
+        "combos": [
+          "SHATTER"
+        ]
+      },
+      "progress": 603079.0126289392,
+      "remaining": [],
+      "effects": {
+        "fire": 0,
+        "frost": 1,
+        "vortex": 0,
+        "blast": 0
+      }
+    },
+    {
+      "name": "All iron",
+      "run": {
+        "version": "topple-4",
+        "shots": [
+          {
+            "ammo": "iron",
+            "angle": -16,
+            "power": 1,
+            "triggerFrame": null
+          },
+          {
+            "ammo": "iron",
+            "angle": -16,
+            "power": 0.85,
+            "triggerFrame": null
+          }
+        ]
+      },
+      "result": {
+        "cleared": true,
+        "stars": 3,
+        "score": 3590,
+        "spent": 40,
+        "shots": 2,
+        "guards": 6,
+        "totalGuards": 6,
+        "destruction": 79,
+        "combos": []
+      },
+      "progress": 602753.9897496306,
+      "remaining": [],
+      "effects": {
+        "fire": 0,
+        "frost": 0,
+        "vortex": 0,
+        "blast": 1
+      }
+    },
+    {
+      "name": "All fire",
+      "run": {
+        "version": "topple-4",
+        "shots": [
+          {
+            "ammo": "fire",
+            "angle": -64,
+            "power": 0.55,
+            "triggerFrame": null
+          },
+          {
+            "ammo": "fire",
+            "angle": -72,
+            "power": 0.85,
+            "triggerFrame": null
+          },
+          {
+            "ammo": "fire",
+            "angle": -32,
+            "power": 0.55,
+            "triggerFrame": null
+          }
+        ]
+      },
+      "result": {
+        "cleared": true,
+        "stars": 2,
+        "score": 2440,
+        "spent": 75,
+        "shots": 3,
+        "guards": 6,
+        "totalGuards": 6,
+        "destruction": 69,
+        "combos": []
+      },
+      "progress": 602688.2082398253,
+      "remaining": [],
+      "effects": {
+        "fire": 45,
+        "frost": 0,
+        "vortex": 0,
+        "blast": 0
+      }
+    },
+    {
+      "name": "Demolition crew",
+      "run": {
+        "version": "topple-4",
+        "shots": [
+          {
+            "ammo": "fire",
+            "angle": -64,
+            "power": 0.55,
+            "triggerFrame": null
+          },
+          {
+            "ammo": "iron",
+            "angle": -8,
+            "power": 1,
+            "triggerFrame": null
+          },
+          {
+            "ammo": "remote",
+            "angle": -8,
+            "power": 0.7,
+            "triggerFrame": null
+          }
+        ]
+      },
+      "result": {
+        "cleared": true,
+        "stars": 2,
+        "score": 3370,
+        "spent": 75,
+        "shots": 3,
+        "guards": 6,
+        "totalGuards": 6,
+        "destruction": 97,
+        "combos": [
+          "CHAIN BLAST"
+        ]
+      },
+      "progress": 603148,
+      "remaining": [],
+      "effects": {
+        "fire": 30,
+        "frost": 0,
+        "vortex": 0,
+        "blast": 2
+      }
+    }
+  ]
+}
