@@ -5,6 +5,8 @@ A daily physics siege for Reddit: scout the castle, load 1–3 bombs from the wa
 - **Devvit App Listing (Private Upload)**: https://developers.reddit.com/apps/topple-daily (`v0.0.2`, private upload only — not publicly published during the hackathon)
 - **Test Subreddit (`< 200` members, Public)**: https://www.reddit.com/r/topple_daily_dev
 - **Playable Demo Post**: https://www.reddit.com/r/topple_daily_dev/comments/1y6jmf2/topple_daily_2_the_glass_pagoda_how_cheaply_can/
+- **48s Narrated Demo Video**: https://youtu.be/xr1yYqBxmhk
+- **Devpost Submission**: https://devpost.com/software/topple-daily
 
 ## What's inside
 
