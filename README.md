@@ -2,8 +2,9 @@
 
 A daily physics siege for Reddit: scout the castle, load 1–3 bombs from the war chest, drag from the catapult cannonball, and topple every guard for the lowest cost. Six distinct ammunition types, brittle frost, spreading fire, oil, gravity wells, and remote charges turn every daily blueprint into a compact puzzle of chain reactions.
 
-- **Devvit App Listing (Private Upload)**: https://developers.reddit.com/apps/topple-daily (`v0.0.1`, private upload only — not publicly published during the hackathon)
-- **Test Subreddit (`< 200` members)**: https://www.reddit.com/r/topple_daily_dev
+- **Devvit App Listing (Private Upload)**: https://developers.reddit.com/apps/topple-daily (`v0.0.2`, private upload only — not publicly published during the hackathon)
+- **Test Subreddit (`< 200` members, Public)**: https://www.reddit.com/r/topple_daily_dev
+- **Playable Demo Post**: https://www.reddit.com/r/topple_daily_dev/comments/1y6jmf2/topple_daily_2_the_glass_pagoda_how_cheaply_can/
 
 ## What's inside
 
@@ -46,7 +47,7 @@ npm run test:e2e    # Desktop (1280×800) + Mobile (390×844) Playwright E2E sui
 
 ## Deployment & hackathon compliance
 
-- **Private upload only**: Deployed via `npx devvit upload` to `https://developers.reddit.com/apps/topple-daily` (`v0.0.1`) and installed on `r/topple_daily_dev` (`< 200` subscribers). `devvit publish` is intentionally **not** run during the hackathon window per contest rules.
+- **Private upload only**: Deployed via `npx devvit upload` to `https://developers.reddit.com/apps/topple-daily` (`v0.0.2`) and installed on `r/topple_daily_dev` (`< 200` subscribers, Public). Playable demo post: `https://www.reddit.com/r/topple_daily_dev/comments/1y6jmf2/topple_daily_2_the_glass_pagoda_how_cheaply_can/`. `devvit publish` is intentionally **not** run during the hackathon window per contest rules.
 - **Art & sound**: All 20 sprites and 2 backgrounds in `public/assets/` are bundled locally (zero external CDN dependencies). Sound effects are synthesized procedurally via Web Audio API.
 
 ## References
