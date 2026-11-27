@@ -53,7 +53,7 @@ export function Round({ castle, day, customId, best = null, mode, campaign, next
   const [angle, setAngle] = useState(DEFAULT_AIM.angle), [power, setPower] = useState(DEFAULT_AIM.power), [inspect, setInspect] = useState(false);
   const [status, setStatus] = useState<Status>({ phase: 'aim', remaining: siege.totalGuards, shotFrame: 0, ability: false, shots: 0, combos: [] });
   const [result, setResult] = useState<Result | null>(null), [saved, setSaved] = useState<Submit | null>(null), [pending, setPending] = useState(false), [error, setError] = useState(''), [card, setCard] = useState(''), [notice, setNotice] = useState('');
-  const [sharing, setSharing] = useState(false), [fast, setFast] = useState(false), [baseline, setBaseline] = useState(best), [unlockedTitle, setUnlockedTitle] = useState<{ icon: string; title: string; stars: number } | null>(null);
+  const [sharing, setSharing] = useState(false), [shared, setShared] = useState(false), [fast, setFast] = useState(false), [baseline, setBaseline] = useState(best), [unlockedTitle, setUnlockedTitle] = useState<{ icon: string; title: string; stars: number } | null>(null);
   const generation = useRef(0), alive = useRef(true);
   useEffect(() => () => { alive.current = false; }, []);
   useEffect(() => () => siege.dispose(), [siege]);
@@ -70,7 +70,7 @@ export function Round({ castle, day, customId, best = null, mode, campaign, next
   const rank = campaign ? currentMilestone(campaign.stars) : null;
 
   function freshSiege(openArmory: boolean) {
-    setBaseline(best); setUnlockedTitle(null); generation.current++; setPending(false); setResult(null); setSaved(null); setError(''); setCard(''); setNotice(''); setInspect(false); setFast(false); setPeeking(false);
+    setBaseline(best); setUnlockedTitle(null); setShared(false); generation.current++; setPending(false); setResult(null); setSaved(null); setError(''); setCard(''); setNotice(''); setInspect(false); setFast(false); setPeeking(false);
     setUsedSlots([]); setSelectedSlot(0);
     const next = new Siege(castle);
     setSiege(next);
@@ -132,9 +132,13 @@ export function Round({ castle, day, customId, best = null, mode, campaign, next
     setSharing(true); setNotice('');
     try {
       const response = await api<{ posted: boolean; text: string; reason?: string }>('/share', { day });
-      if (response.posted) setNotice('Your spoiler-free score card is in the comments.');
+      if (response.posted) { setShared(true); setNotice('✓ Posted to Reddit comments! Close this popup to view it below the post.'); }
       else { setCard(response.text); try { await navigator.clipboard.writeText(response.text); setNotice('Score card copied. ' + (response.reason ?? '')); } catch { setNotice('Select and copy your score card below. ' + (response.reason ?? '')); } }
-    } catch (error) { setNotice(message(error)); } finally { setSharing(false); }
+    } catch (error) {
+      const msg = message(error);
+      if (msg.includes('already been posted')) { setShared(true); setNotice('✓ Already posted to Reddit comments! Close this popup to view it below.'); }
+      else setNotice(msg);
+    } finally { setSharing(false); }
   }
 
   return <div className="round fullscreen-stage">
@@ -187,7 +191,7 @@ export function Round({ castle, day, customId, best = null, mode, campaign, next
             {verify && onExitVerify && <button className="secondary" onClick={onExitVerify}>{result.cleared ? 'Use verified blueprint' : 'Back to blueprint'}</button>}
             {!verify && onLeaderboard && <button className="secondary" onClick={onLeaderboard}>Hall of fame</button>}
           </div>
-          {result.cleared && !customId && !verify && saved && <button className="text-button share-button" disabled={sharing} onClick={() => void share()}>{sharing ? 'Sharing…' : mode === 'practice' ? 'Copy score card' : 'Post spoiler-free card'}</button>}
+          {result.cleared && !customId && !verify && saved && (shared ? <p className="share-done" role="status">✓ Posted to Reddit comments</p> : <button className="text-button share-button" disabled={sharing} onClick={() => void share()}>{sharing ? 'Sharing…' : mode === 'practice' ? 'Copy score card' : 'Post spoiler-free card'}</button>)}
           {notice && <p className="notice" role="status">{notice}</p>}{card && <textarea className="score-card-text" aria-label="Spoiler-free score card" value={card} readOnly onFocus={e => e.currentTarget.select()} />}
         </section></div>}
       </div>

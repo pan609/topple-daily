@@ -150,7 +150,17 @@ html,body,#root{height:100%;overflow:hidden;background:radial-gradient(circle at
 .milestone-chip b{font-weight:700;white-space:nowrap}
 .milestone-chip span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .milestone-chip.unlocked{background:linear-gradient(180deg,#4c381c,#342411);border:1px solid #d4a34f;color:#ffe6a8;box-shadow:inset 0 1px #ffebb833}
-.milestone-unlock{margin-top:8px;padding:7px 10px;border-radius:6px;background:linear-gradient(180deg,#f5dca0,#e6be6a);border:1px solid #a77829;color:#4a3008!important;font-weight:700;font-size:12px}
+.milestone-unlock{margin-top:6px;padding:5px 9px;border-radius:6px;background:linear-gradient(180deg,#f5dca0,#e6be6a);border:1px solid #a77829;color:#4a3008!important;font-weight:700;font-size:11px}
+.share-done{margin-top:8px;padding:5px 10px;border-radius:6px;background:#dce9c6;border:1px solid #8ea862;color:#2f4c1c!important;font-weight:700;font-size:11px}
+.fullscreen-app .result-card{max-width:440px;padding:14px 18px}
+.fullscreen-app .result-stars{font-size:22px;letter-spacing:4px}
+.fullscreen-app .result-card .eyebrow{margin:3px 0 4px}
+.fullscreen-app .result-card h2{font-size:22px}
+.fullscreen-app .result-card>p:not(.eyebrow){margin-top:4px;line-height:1.45}
+.fullscreen-app .score-number{font-size:28px;margin-top:6px}
+.fullscreen-app .result-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:10px}
+.fullscreen-app .result-actions button{min-height:36px;padding:6px 10px;font-size:11px;width:100%}
+.fullscreen-app .result-card .share-button{min-height:30px;padding:4px;margin-top:4px}
 .campaign-stage-num em{font-style:normal;color:#f1d39a;letter-spacing:.3px;font-weight:600}
 .campaign-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .campaign-card{display:flex;flex-direction:column;gap:8px;padding:13px 14px;text-align:left;background:linear-gradient(180deg,#382a1d,#2b2016);border:1.5px solid #654d30;border-radius:10px;color:#f3e5c7}
@@ -174,6 +184,12 @@ html,body,#root{height:100%;overflow:hidden;background:radial-gradient(circle at
 .modal .fullscreen-stage .battle-wrap{width:100%;height:auto;aspect-ratio:1100/620}
 .modal .armory-overlay{position:absolute;border-radius:10px}
 
+@media(max-width:920px){
+  .belt-pill{padding:4px 8px 4px 5px;gap:5px;min-height:34px}
+  .belt-pill img{width:22px;height:22px}
+  .belt-pill small{display:none}
+  .fullscreen-app .mutator-label{display:none}
+}
 @media(max-width:800px){
   .fullscreen-app{padding:6px 10px 8px;gap:6px}
   .fullscreen-app .header-level strong{max-width:24vw;font-size:13px}
