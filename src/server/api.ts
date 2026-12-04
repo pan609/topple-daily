@@ -44,6 +44,12 @@ export function createApi(platform: Platform) {
       return { day: d, number: dayNumber(d), title: castle.title, cleared: !!best?.result.cleared, stars: best?.result.stars ?? 0, spent: best ? best.result.spent : null, score: best ? best.result.score : null };
     });
   }
+  const validPostDay = (day: unknown, today = dayKey()): day is string => {
+    if (typeof day !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(day)) return false;
+    const stamp = Date.parse(day + 'T00:00:00Z');
+    return Number.isFinite(stamp) && dayKey(new Date(stamp)) === day && stamp <= Date.parse(today) && stamp >= Date.UTC(2026, 10, 26);
+  };
+  const playableDay = (day: unknown): day is string => allowedDay(day) || (validPostDay(day) && day === platform.postDay());
   async function resolve(day: unknown, customId: unknown, challenge?: unknown): Promise<{ castle: Castle; scope: string }> {
     if (challenge !== undefined) {
       if (challenge !== SHOWCASE || customId != null) throw new Error('This castle selector is unavailable.');
@@ -53,12 +59,12 @@ export function createApi(platform: Platform) {
       const raw = await store.get(communityKey(customId)); if (!raw) throw new Error('Castle was not found.');
       const community: CommunityCastle = JSON.parse(raw); return { castle: community.castle, scope: `custom:${customId}` };
     }
-    if (!allowedDay(day)) throw new Error('Choose today or one of the last six UTC days.');
+    if (!playableDay(day)) throw new Error('Choose today or one of the last six UTC days.');
     return { castle: dailyCastle(day), scope: day };
   }
   api.get('/bootstrap', async c => {
     const requested = c.req.query('day') ?? platform.postDay() ?? dayKey();
-    const day = allowedDay(requested) ? requested : dayKey();
+    const day = playableDay(requested) ? requested : dayKey();
     const challenge = c.req.query('challenge');
     const { castle, scope } = await resolve(day, undefined, challenge);
     const user = await platform.who();
@@ -103,7 +109,7 @@ export function createApi(platform: Platform) {
   });
   api.post('/share', async c => {
     const user = await requireUser(); const input: unknown = await c.req.json();
-    if (!isRecord(input) || !allowedDay(input.day)) throw new Error('Invalid date.');
+    if (!isRecord(input) || !playableDay(input.day)) throw new Error('Invalid date.');
     const best = readPlayer(await store.get(keyFor(input.day, user.id)))?.best;
     if (!best) throw new Error('Finish a siege before sharing a verified score.');
     const r = best.result, castle = dailyCastle(input.day);
